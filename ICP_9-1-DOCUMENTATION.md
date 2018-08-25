@@ -30,6 +30,12 @@ https://github.com/Niteesha97/CS551_team_ICP_9-1/blob/master/webstorm.PNG
 # 6. ANDROID STUDIO
 Android Studio is an integrated development environment (IDE) from Google that provides developers with tools needed to build applications for the Android OS platform. It is flexible, fast and feature rich emulator.
 
+https://github.com/Niteesha97/CS551_team_ICP_9-1/blob/master/android%20studio.PNG
+
+# 7. BRACKETS IDE
+Brackets is a source code editor with a primary focus on web development.
+
+
 
 
 
