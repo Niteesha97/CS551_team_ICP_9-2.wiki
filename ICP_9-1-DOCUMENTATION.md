@@ -15,6 +15,12 @@ https://github.com/Niteesha97/CS551_team_ICP_9-1/blob/master/github%20desktop.PN
 # 3. ZENHUB
 Zenhub is a agile project management within Github. In this we can drag and drop stories to different completion status, add milestones and issues.
 
+https://github.com/Niteesha97/CS551_team_ICP_9-1/blob/master/zenhub.PNG
+
+# 4. CREATELY
+Creately is an online diagramming software. We can create flowcharts, mind maps, organisational charts, uml designs and many other diagram types.
+
+
 
 
 
