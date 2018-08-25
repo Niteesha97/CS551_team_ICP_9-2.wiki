@@ -50,6 +50,14 @@ Node package manager is a package manager for the JavaScript programming languag
 # 10. IONIC
 Ionic is an open-source Software development kit for hybrid mobile app development.
 
+![](https://github.com/Niteesha97/CS551_team_ICP_9-1/blob/master/g.Ionic-CLI.jpg)
+
+# REFERENCES
+
+* Google
+* CS5551 Tutorial-1
+
+
 
 
 
