@@ -57,7 +57,7 @@ Ionic is an open-source Software development kit for hybrid mobile app developme
 * Google
 * CS5551 Tutorial-1
 
-
+## My Partner's Wiki Page:
 
 
 
