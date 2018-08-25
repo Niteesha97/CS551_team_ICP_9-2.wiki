@@ -40,7 +40,11 @@ Brackets is a source code editor with a primary focus on web development.
 # 8. NODE JS
 Node.js is a platform built on Chrome's JavaScript runtime for easily building fast and scalable network applications.
 
- 
+![]( https://github.com/Niteesha97/CS551_team_ICP_9-1/blob/master/nodes.jpg)
+
+# 9. NPM (Node Package Manager)
+Node package manager is a package manager for the JavaScript programming language and is a command line interface program to manage node.js libraries.
+
 
 
 
