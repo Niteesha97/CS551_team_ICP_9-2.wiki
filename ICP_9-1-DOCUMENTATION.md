@@ -25,6 +25,12 @@ https://github.com/Niteesha97/CS551_team_ICP_9-1/blob/master/creatly.PNG
 # 5. WEBSTORM
 WebStorm is an IDE that gives you the best coding assistance for JavaScript, HTML and CSS and a wide range of modern web technologies.
 
+https://github.com/Niteesha97/CS551_team_ICP_9-1/blob/master/webstorm.PNG
+
+# 6. ANDROID STUDIO
+Android Studio is an integrated development environment (IDE) from Google that provides developers with tools needed to build applications for the Android OS platform. It is flexible, fast and feature rich emulator.
+
+
 
 
 
