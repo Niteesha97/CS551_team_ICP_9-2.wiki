@@ -45,6 +45,12 @@ Node.js is a platform built on Chrome's JavaScript runtime for easily building f
 # 9. NPM (Node Package Manager)
 Node package manager is a package manager for the JavaScript programming language and is a command line interface program to manage node.js libraries.
 
+![](https://github.com/Niteesha97/CS551_team_ICP_9-1/blob/master/npm.PNG)
+
+# 10. IONIC
+Ionic is an open-source Software development kit for hybrid mobile app development.
+
+
 
 
 
