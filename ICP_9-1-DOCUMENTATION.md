@@ -10,30 +10,38 @@ Github is a platform where we create repositories using our git account and use 
 # 2. GIT DESKTOP
 In Git Desktop we clone the repositories which we create in the github account.
 
-https://github.com/Niteesha97/CS551_team_ICP_9-1/blob/master/github%20desktop.PNG
+![](https://github.com/Niteesha97/CS551_team_ICP_9-1/blob/master/github%20desktop.PNG)
 
 # 3. ZENHUB
 Zenhub is a agile project management within Github. In this we can drag and drop stories to different completion status, add milestones and issues.
 
-https://github.com/Niteesha97/CS551_team_ICP_9-1/blob/master/zenhub.PNG
+![](https://github.com/Niteesha97/CS551_team_ICP_9-1/blob/master/zenhub.PNG)
 
 # 4. CREATELY
 Creately is an online diagramming software. We can create flowcharts, mind maps, organisational charts, uml designs and many other diagram types.
 
-https://github.com/Niteesha97/CS551_team_ICP_9-1/blob/master/creatly.PNG
+![](https://github.com/Niteesha97/CS551_team_ICP_9-1/blob/master/creatly.PNG)
 
 # 5. WEBSTORM
 WebStorm is an IDE that gives you the best coding assistance for JavaScript, HTML and CSS and a wide range of modern web technologies.
 
-https://github.com/Niteesha97/CS551_team_ICP_9-1/blob/master/webstorm.PNG
+![](https://github.com/Niteesha97/CS551_team_ICP_9-1/blob/master/webstorm.PNG)
 
 # 6. ANDROID STUDIO
 Android Studio is an integrated development environment (IDE) from Google that provides developers with tools needed to build applications for the Android OS platform. It is flexible, fast and feature rich emulator.
 
-https://github.com/Niteesha97/CS551_team_ICP_9-1/blob/master/android%20studio.PNG
+![](https://github.com/Niteesha97/CS551_team_ICP_9-1/blob/master/android%20studio.PNG)
 
 # 7. BRACKETS IDE
 Brackets is a source code editor with a primary focus on web development.
+
+![](https://github.com/Niteesha97/CS551_team_ICP_9-1/blob/master/brackets%20ide.PNG)
+
+# 8. NODE JS
+Node.js is a platform built on Chrome's JavaScript runtime for easily building fast and scalable network applications.
+
+ 
+
 
 
 
