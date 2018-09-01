@@ -4,7 +4,7 @@
 ##  PARTNER ID : 7
 
 ##  OBJECTIVE-
-    To create a single page application using bootstrap framework which should have two text fields State Code and City Name. By passing the values it should display the weather details of the city like temperature and weather conditions for the next 5 hours.
+To create a single page application using bootstrap framework which should have two text fields State Code and City Name. By passing the values it should display the weather details of the city like temperature and weather conditions for the next 5 hours.
 
 ## Tools Used:
 1. Html
