@@ -25,7 +25,7 @@
 2. Then we use the IBM watson where we use to convert text to speech api and create the above username and password.
 
 ## INPUT
-
+![](https://github.com/Niteesha97/CS551_team_ICP_9-2/blob/master/image%201.PNG)
 ## OUTPUT
 
 ## CODE SNIPPET
