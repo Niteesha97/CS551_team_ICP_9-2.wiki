@@ -30,6 +30,13 @@
 
 ## CODE SNIPPET
 
+## REFERENCES
+* GOOGLE
+* CS551-tutorial_3
+* https://www.w3schools.com/
+
+## PARTNER'S WIKI LINK:
+https://github.com/saidivyachennupati/cs551_team9_icp_9-2/wiki/ICP_3-DOCUMENTATION
 
 
 
