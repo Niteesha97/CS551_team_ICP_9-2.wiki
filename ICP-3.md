@@ -20,6 +20,16 @@
   * USERNAME - 31c6f0f2-8a34-4dd7-89f3-704df699a0b3
   * PASSWORD - QmbwekUskHOY
 
-##
+## PROCEDURE
+1. First, we use nutririonix to create the above appid and appkey.
+2. Then we use the IBM watson where we use to convert text to speech api and create the above username and password.
+
+## INPUT
+
+## OUTPUT
+
+## CODE SNIPPET
+
+
 
 
