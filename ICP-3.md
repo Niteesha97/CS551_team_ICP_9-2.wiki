@@ -2,3 +2,14 @@
 ## CLASS ID : 31
 ## PARTNER NAME : SAI DIVYA CHENNUPATI
 ## PARTNER ID : 7
+
+## OBJECTIVE
+1. To create own necessary keys (Nutritionix and IBM Watson text to speech API’s) to complete assignment.
+2. Make an application using an url-1 to display following information about Calories and serving weight in grams.
+3. Use Watson Text to speech API using url-2 to speak out the searched keyword.
+
+## URL'S
+1. url-1: https://api.nutritionix.com/v1_1/search/“Your search term”?results=0:1&fields=*&appId=”Your app ID”&appKey=”Your API key”.
+2. url-2: https://stream.watsonplatform.net/text-to-speech/api/v1/synthesize?username=f61d1286-72ec-4d67-a0a2-16969a62acac&password=4AmGC8jSSy5G&text=”Your search term”.
+
+
