@@ -12,4 +12,14 @@
 1. url-1: https://api.nutritionix.com/v1_1/search/“Your search term”?results=0:1&fields=*&appId=”Your app ID”&appKey=”Your API key”.
 2. url-2: https://stream.watsonplatform.net/text-to-speech/api/v1/synthesize?username=f61d1286-72ec-4d67-a0a2-16969a62acac&password=4AmGC8jSSy5G&text=”Your search term”.
 
+## KEYS CREATED AND USED
+1. Nutritionix 
+  * APPID - 7739eaaa
+  * APPKEY - df394e05b7f83348f1eadb3887c31661
+2. IBM watson
+  * USERNAME - 31c6f0f2-8a34-4dd7-89f3-704df699a0b3
+  * PASSWORD - QmbwekUskHOY
+
+##
+
 
