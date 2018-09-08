@@ -27,7 +27,7 @@
 ## INPUT
 ![](https://github.com/Niteesha97/CS551_team_ICP_9-2/blob/master/image%201.PNG)
 ## OUTPUT
-
+![](https://github.com/Niteesha97/CS551_team_ICP_9-2/blob/master/image%202.PNG)
 ## CODE SNIPPET
 ![](https://github.com/Niteesha97/CS551_team_ICP_9-2/blob/master/code%201.PNG)
 ![](https://github.com/Niteesha97/CS551_team_ICP_9-2/blob/master/code%202.PNG)
