@@ -24,6 +24,7 @@
 ![](https://github.com/Niteesha97/CS551_team_ICP_9-2/blob/master/t6.PNG)
 
 ## INPUTS
+![](https://github.com/Niteesha97/CS551_team_ICP_9-2/blob/master/screen%201.PNG)
 
 ## OUTPUTS
 
