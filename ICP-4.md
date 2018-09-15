@@ -11,6 +11,7 @@
 ## CODE
 ### Login Page
 ![](https://github.com/Niteesha97/CS551_team_ICP_9-2/blob/master/login%201.PNG)
+![](https://github.com/Niteesha97/CS551_team_ICP_9-2/blob/master/login%202.PNG)
 
 
 ## INPUTS
