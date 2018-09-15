@@ -8,9 +8,12 @@
 2.Change the Translate activity so that the user will be able to select any two of the available languages one as his source and the other as the target language to be translated to.
 3.Create a logout button in translate page to take back the user to login page.
 
+## CODE
+
 ## INPUTS
 
 ## OUTPUTS
+
 
 ## PROCEDURE
 * Create the login page which consists of username and password and sign in with with correct creditionals which leads to the translate page.
