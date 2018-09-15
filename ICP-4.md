@@ -9,9 +9,21 @@
 3.Create a logout button in translate page to take back the user to login page.
 
 ## INPUTS
+
 ## OUTPUTS
+
 ## PROCEDURE
 * Create the login page which consists of username and password and sign in with with correct creditionals which leads to the translate page.
 * In the translate page we need to take two languages where one language we take as source and the other should be taken as target language in which the text is converted.
 * After the text gets displayed, by clicking the logout button it goes back to the login page.
+
+## YOUTUBE LINK
+
+
+## REFERENCES
+GOOGLE
+CS551-tutorial_3
+https://www.w3schools.com/
+
+## PARTNER'S WIKI LINK:
 
