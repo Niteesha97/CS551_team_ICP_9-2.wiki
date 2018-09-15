@@ -9,6 +9,9 @@
 3.Create a logout button in translate page to take back the user to login page.
 
 ## CODE
+### Login Page
+![](https://github.com/Niteesha97/CS551_team_ICP_9-2/blob/master/login%201.PNG)
+
 
 ## INPUTS
 
