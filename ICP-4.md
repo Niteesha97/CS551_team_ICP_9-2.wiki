@@ -29,7 +29,7 @@
 ![](https://github.com/Niteesha97/CS551_team_ICP_9-2/blob/master/screen%203.PNG)
 
 ## OUTPUTS
-
+![](https://github.com/Niteesha97/CS551_team_ICP_9-2/blob/master/screen%204.PNG)
 
 ## PROCEDURE
 * Create the login page which consists of username and password and sign in with with correct creditionals which leads to the translate page.
@@ -37,7 +37,7 @@
 * After the text gets displayed, by clicking the logout button it goes back to the login page.
 
 ## YOUTUBE LINK
-
+https://www.youtube.com/watch?v=HSr1QPakdk0
 
 ## REFERENCES
 * GOOGLE
