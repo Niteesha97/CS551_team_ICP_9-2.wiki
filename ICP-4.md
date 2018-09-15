@@ -15,7 +15,8 @@
 ![](https://github.com/Niteesha97/CS551_team_ICP_9-2/blob/master/login%202.PNG)
 ![](https://github.com/Niteesha97/CS551_team_ICP_9-2/blob/master/login%203.PNG)
 
-### 
+### Translate Page
+
 
 
 ## INPUTS
@@ -36,4 +37,4 @@
 * CS551-tutorial_3
 
 ## PARTNER'S WIKI LINK:
-
+https://github.com/saidivyachennupati/cs551_team9_icp_9-2/wiki/ICP_4-DOCUMENTATION/_edit
