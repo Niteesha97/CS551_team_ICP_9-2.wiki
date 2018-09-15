@@ -16,6 +16,7 @@
 ![](https://github.com/Niteesha97/CS551_team_ICP_9-2/blob/master/login%203.PNG)
 
 ### Translate Page
+![](https://github.com/Niteesha97/CS551_team_ICP_9-2/blob/master/t1.PNG)
 
 
 
