@@ -21,9 +21,9 @@
 
 
 ## REFERENCES
-GOOGLE
-CS551-tutorial_3
-https://www.w3schools.com/
+* GOOGLE
+* CS551-tutorial_3
+* https://www.w3schools.com/
 
 ## PARTNER'S WIKI LINK:
 
