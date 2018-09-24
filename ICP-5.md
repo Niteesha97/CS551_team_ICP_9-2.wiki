@@ -23,8 +23,11 @@ The above screenshot code describes about retrieving the user current location a
 ## OUTPUT
 
 ## YOUTUBE LINK
-https://youtu.be/UzPOWpGLCt0
+https://youtu.be/LA3kf0RocYU
+
 ## PARTNER'S WIKI LINK
+https://github.com/saidivyachennupati/cs551_team9_icp_9-2/wiki/ICP_5-DOCUMENTATION
 
 ## REFERENCES
-
+* https://developers.google.com/maps/documentation/android-api/current-place-tutorial
+* 
