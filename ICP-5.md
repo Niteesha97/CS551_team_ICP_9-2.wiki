@@ -26,6 +26,8 @@ The above screenshot code describes about retrieving the user current location a
 ## OUTPUT
 ![](https://github.com/Niteesha97/CS551_team_ICP_9-2/blob/master/ICP%205/documentation/output.jpg)
 
+The above output screenshot shows the user's current location along with its longitude and latitude of the location and also a marker is pointed at the current location.
+
 ## YOUTUBE LINK
 https://youtu.be/LA3kf0RocYU
 
