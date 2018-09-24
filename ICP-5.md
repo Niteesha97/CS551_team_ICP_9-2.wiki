@@ -13,6 +13,7 @@ The objective of the assignment is to display user’s current location with a m
 
 ## CODE
 ### * Creating and giving the key
+![](https://github.com/Niteesha97/CS551_team_ICP_9-2/blob/master/ICP%205/documentation/key.PNG)
 
 Here the location key has been created in the google console and the key is given in the android project of mapactivity in google_maps_api.xml file.
 
