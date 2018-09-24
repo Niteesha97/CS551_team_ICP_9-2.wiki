@@ -12,3 +12,19 @@ The objective of the assignment is to display user’s current location with a m
 * GitHub Desktop
 
 ## CODE
+### * Creating and giving the key
+
+Here the location key has been created in the google console and the key is given in the android project of mapactivity in google_maps_api.xml file.
+
+### * Code
+
+The above screenshot code describes about retrieving the user current location and displaying the longitude and latitudes and also adding the marker on the map. We also get the permissions we need for accessing the location.
+
+## OUTPUT
+
+## YOUTUBE LINK
+
+## PARTNER'S WIKI LINK
+
+## REFERENCES
+
