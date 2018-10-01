@@ -19,9 +19,12 @@ Create a simple ionic application using tab ionic template and in that create:
 ![](https://github.com/Niteesha97/CS551_team_ICP_9-2/blob/master/ICP_6/documentation/LOGIN%20CODE.PNG)
 This is the code for the login page where we create two fields username and password and also two buttons that is sign in and register. 
 
-## REGISTER PAGE
+### REGISTER PAGE
 ![](https://github.com/Niteesha97/CS551_team_ICP_9-2/blob/master/ICP_6/documentation/register%20code.PNG)
 This is the registration page code where we created 5 fields those are firstname , lastname, email, password and confirm password and also a button to create the account.
+
+### CONTACTS PAGE
+ 
 
 ## OUTPUT
 ### LOGIN PAGE OUTPUT
@@ -42,6 +45,7 @@ The above image  displays the registration page. If the user do not have the acc
 After giving all the details user need to click on create button to create the account.
 
 ### CONTACT PAGE OUTPUT
+![](https://github.com/Niteesha97/CS551_team_ICP_9-2/blob/master/ICP_6/documentation/output%205.PNG)
 
 Here the contact page consists of the header content and also ion-item is created that is @ionicframework.
 
