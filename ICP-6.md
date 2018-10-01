@@ -14,4 +14,9 @@ Create a simple ionic application using tab ionic template and in that create:
 * Command prompt
 
 ## CODE
+
 ### LOGIN PAGE
+![](https://github.com/Niteesha97/CS551_team_ICP_9-2/blob/master/ICP_6/documentation/LOGIN%20CODE.PNG)
+This is the code for the login page where we create two fields username and password and also two buttons that is sign in and register. 
+
+## REGISTER PAGE
