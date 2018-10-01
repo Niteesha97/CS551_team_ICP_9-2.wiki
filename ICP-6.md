@@ -26,4 +26,13 @@ This is the registration page code where we created 5 fields those are firstname
 ## OUTPUT
 ### LOGIN PAGE OUTPUT
  ![](https://github.com/Niteesha97/CS551_team_ICP_9-2/blob/master/ICP_6/documentation/output%201.PNG)
+
+The above screenshot shows the output of the login page where it displays the username and password fields and the buttons to sign in and register.
 ![](https://github.com/Niteesha97/CS551_team_ICP_9-2/blob/master/ICP_6/documentation/output%203.PNG)
+
+In the above login page screenshot first we give the username and password credentials which we mentioned in the code. After giving them we should click sign in which displays the above message as "welcome username".
+![](https://github.com/Niteesha97/CS551_team_ICP_9-2/blob/master/ICP_6/documentation/output%204.PNG)
+
+Here in the above screenshot we are giving  one of the crendential incorrect which leads on displaying the above message as Login failed and to enter the valid credentials.
+
+### REGISTER PAGE OUTPUT
