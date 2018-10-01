@@ -36,3 +36,22 @@ In the above login page screenshot first we give the username and password crede
 Here in the above screenshot we are giving  one of the crendential incorrect which leads on displaying the above message as Login failed and to enter the valid credentials.
 
 ### REGISTER PAGE OUTPUT
+![](https://github.com/Niteesha97/CS551_team_ICP_9-2/blob/master/ICP_6/documentation/output%202.PNG)
+
+The above image  displays the registration page. If the user do not have the account then the user creates a new account in the registration page. Here we take the user details such as firstname, lastname, email, password and confirm password.
+After giving all the details user need to click on create button to create the account.
+
+### CONTACT PAGE OUTPUT
+
+Here the contact page consists of the header content and also ion-item is created that is @ionicframework.
+
+## YOUTUBE LINK
+https://www.youtube.com/watch?v=bI1xesO9dno
+
+## PARTNER'S WIKI LINK
+https://github.com/saidivyachennupati/cs551_team9_icp_9-2/wiki/ICP_6-DOCUMENTATION
+
+## REFERENCES
+* https://www.youtube.com/watch?v=0jamhGf-8ww&list=PLYxzS__5yYQljbuGjaeugpqs9U07gS5P5&index=1
+* https://www.youtube.com/watch?v=qs2n_poLarc
+* CS5551 - ASE spreedsheet
