@@ -26,3 +26,4 @@ This is the registration page code where we created 5 fields those are firstname
 ## OUTPUT
 ### LOGIN PAGE OUTPUT
  ![](https://github.com/Niteesha97/CS551_team_ICP_9-2/blob/master/ICP_6/documentation/output%201.PNG)
+![](https://github.com/Niteesha97/CS551_team_ICP_9-2/blob/master/ICP_6/documentation/output%203.PNG)
