@@ -37,11 +37,15 @@ Here this is index.html code which is present in www. Here we keep the code whic
 
 ![](https://github.com/Niteesha97/CS551_team_ICP_9-2/blob/master/ICP_7/DOCUMENTATION/image%201.PNG)
 
-After running the application we get the above screenshot which shows the firebase login whhich consists of username and password fields and login and register buttons to creator enter into your account.
+After running the application we get the above screenshot which shows the firebase login which consists of username and password fields and login and register buttons to creator enter into your account.
 ![](https://github.com/Niteesha97/CS551_team_ICP_9-2/blob/master/ICP_7/DOCUMENTATION/app%20icon.jpeg)
 
 Now open the playstore in android phone and download the ionic devapp which have the above icon as image.
+
 ![](https://github.com/Niteesha97/CS551_team_ICP_9-2/blob/master/ICP_7/DOCUMENTATION/n1.jpeg)
+![](https://github.com/Niteesha97/CS551_team_ICP_9-2/blob/master/ICP_7/DOCUMENTATION/n2.jpeg)
+
+Here after opening the app we create our own account and login into it. The above screenshots shows the account login pages and how they are connected to wifi. After clicking on the desktop button we get the camera to capture the images.
 
 
 
