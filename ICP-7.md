@@ -1,8 +1,8 @@
-## Name: Kothinti Niteesha
+## NAME : NITEESHA KOTHINTI
 ## CLASS ID : 31
 ## PARTNER NAME : SAI DIVYA CHENNUPATI
 ## PARTNER ID : 7
-## Course: CS5551-Advanced Software Engineering
+## COURSE: CS5551-Advanced Software Engineering
 
 ## OBJECTIVE
 * Create your own firebase account enable authentication using email and password. 
