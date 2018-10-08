@@ -16,5 +16,14 @@
 ## PROCESS
 * First step is to open firebase and create an developer account in it.
 * Login into the account and create a new project.
-* Opening the project 
+* Opening the project go to settings and click on project settings.
+* In this go to general tab and click on the 'Add Firebase to your web app' and copy the code shown and paste into the
+  original code script.
+* Then go to the authentication tab and enable the email/password and then go to the database tab and create the real time 
+  database.
+* In the real time database change the rules to true and publish them.
+* Now run the project.
+
+## CODE
+ 
 
