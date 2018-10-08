@@ -9,5 +9,12 @@
 * Capture and save images to the your respective account such that when you login again it should display the previously stored images.
 
 ## TECHNOLOGIES USED
-* 
+* IONIC
+* Brackets
+* Ionic Devapp
+
+## PROCESS
+* First step is to open firebase and create an developer account in it.
+* Login into the account and create a new project.
+* Opening the project 
 
