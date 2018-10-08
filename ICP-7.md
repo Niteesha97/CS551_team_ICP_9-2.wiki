@@ -41,6 +41,7 @@ After running the application we get the above screenshot which shows the fireba
 ![](https://github.com/Niteesha97/CS551_team_ICP_9-2/blob/master/ICP_7/DOCUMENTATION/app%20icon.jpeg)
 
 Now open the playstore in android phone and download the ionic devapp which have the above icon as image.
+![](https://github.com/Niteesha97/CS551_team_ICP_9-2/blob/master/ICP_7/DOCUMENTATION/n1.jpeg)
 
 
 
