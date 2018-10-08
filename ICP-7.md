@@ -34,3 +34,11 @@ Here this is index.html code which is present in www. Here we keep the code whic
 
 ## APPLICATION
 * First run the project in the command prompt in ionic by giving ionic serve as the command.
+
+![](https://github.com/Niteesha97/CS551_team_ICP_9-2/blob/master/ICP_7/DOCUMENTATION/image%201.PNG)
+
+After running the application we get the above screenshot which shows the firebase login whhich consists of username and password fields and login and register buttons to creator enter into your account.
+
+
+
+ 
