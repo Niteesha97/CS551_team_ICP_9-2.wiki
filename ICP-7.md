@@ -48,6 +48,11 @@ Here after opening the app we create our own account and login into it. The abov
 ![](https://github.com/Niteesha97/CS551_team_ICP_9-2/blob/master/ICP_7/DOCUMENTATION/image%202.PNG)
 
 Here in the firebase login page we give the username and password and regiter into it.
+![](https://github.com/Niteesha97/CS551_team_ICP_9-2/blob/master/ICP_7/DOCUMENTATION/IMAGE%203.PNG)
+
+After logging into the firebase login page we get the folder where the images are stored and displays the images. The above screenshot shows the secure folder.
+
+
 
 
 
