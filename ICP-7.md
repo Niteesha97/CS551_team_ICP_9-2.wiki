@@ -38,6 +38,10 @@ Here this is index.html code which is present in www. Here we keep the code whic
 ![](https://github.com/Niteesha97/CS551_team_ICP_9-2/blob/master/ICP_7/DOCUMENTATION/image%201.PNG)
 
 After running the application we get the above screenshot which shows the firebase login whhich consists of username and password fields and login and register buttons to creator enter into your account.
+![](https://github.com/Niteesha97/CS551_team_ICP_9-2/blob/master/ICP_7/DOCUMENTATION/app%20icon.jpeg)
+
+Now open the playstore in android phone and download the ionic devapp which have the above icon as image.
+
 
 
 
