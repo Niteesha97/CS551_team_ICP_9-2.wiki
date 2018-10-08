@@ -30,3 +30,7 @@
 Here this is index.html code which is present in www. Here we keep the code which consists of keys, domains and so on from 
 'Add Firebase to your web app' from the project to the index.html code under script.
 
+![](https://github.com/Niteesha97/CS551_team_ICP_9-2/blob/master/ICP_7/DOCUMENTATION/code%202.PNG)
+
+## APPLICATION
+* First run the project in the command prompt in ionic by giving ionic serve as the command.
