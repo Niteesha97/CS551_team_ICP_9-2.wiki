@@ -10,3 +10,8 @@ Create an application using client-server model from MEAN stack framework:
 2. REST calling should be on the server side and parse the data to the frontend.
 
 ## YOUTUBE LINK
+https://www.youtube.com/watch?v=q1Bwqmax9bM&t=3s
+
+## REFERENCES 
+* GOOGLE
+* CS551 Spreedsheet
